@@ -2,11 +2,18 @@ import {initializeApp} from "https://www.gstatic.com/firebasejs/12.18.0/firebase
 import {getDatabase,ref,set,onValue,runTransaction,update} from "https://www.gstatic.com/firebasejs/12.18.0/firebase-database.js";
 
 /* 1) Create a Firebase Web App and paste its config below. */
-const firebaseConfig={
-  apiKey:"PASTE_API_KEY",authDomain:"PASTE_PROJECT.firebaseapp.com",
-  databaseURL:"PASTE_DATABASE_URL",projectId:"PASTE_PROJECT",
-  storageBucket:"PASTE_BUCKET",messagingSenderId:"PASTE_SENDER_ID",appId:"PASTE_APP_ID"
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCfZLy3_5oJHwZbikXebmW2-6Q91LiciOc",
+  authDomain: "movie-auction-a892b.firebaseapp.com",
+  databaseURL: "https://movie-auction-a892b-default-rtdb.firebaseio.com",
+  projectId: "movie-auction-a892b",
+  storageBucket: "movie-auction-a892b.firebasestorage.app",
+  messagingSenderId: "1073069631245",
+  appId: "1:1073069631245:web:bdd34d336112246881f244",
+  measurementId: "G-139XZJYHS5"
 };
+  
 const app=initializeApp(firebaseConfig),db=getDatabase(app);
 const $=x=>document.getElementById(x);
 let role=null,roomCode=null,myId=null,myName=null,data=null,unsub=null;
